@@ -1,0 +1,9 @@
+{
+  "name": "irts-bvrtgel",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "echo 'Lint amjilttai'",
+    "test": "echo 'Test amjilttai'",
+    "build": "echo 'Build amjilttai'"
+  }
+}
